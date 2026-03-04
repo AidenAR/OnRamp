@@ -1,0 +1,43 @@
+© 2025 OnRamp Solutions Inc.
+Customer Scenario
+A small company manufactures widgets but struggles to keep track of its inventory. They’ve
+asked you to build a simple system that helps them manage parts and where those parts
+are located.
+Here’s what we’ve heard from the customer’s employees:
+• “We can’t keep track of what parts we actually have on hand. Sometimes the same
+part gets entered twice with slightly different names.”
+• “Different people adjust counts at the same time, and the numbers don’t always
+make sense afterwards.”
+• “Sometimes we can’t figure out how or why our counts changed. It makes it hard to
+trust the numbers.”
+• “It would be nice to see how many parts we have overall, not just at a single
+location.”
+• “We might add more warehouses in the future, but right now we just need
+something small that works.”
+Your Challenge
+Using a relational database (Postgres, SQL Server Express, or MySQL), build a small
+application (web, desktop, or API-based) using any framework/language of your choice.
+Requirements
+Users must be able to:
+1. Add parts (e.g., part number, description, etc.)
+2. Add locations (e.g., warehouse, shelf, etc.)
+3. Manage and review inventory:
+a. Adjust quantities of a part at a location
+b. Move inventory between locations
+c. View current inventory (by location and overall)
+4. Understand and trust inventory numbers with context and transparency
+© 2025 OnRamp Solutions Inc.
+Key Deliverables
+• Database schema (SQL file or migration script)
+• Application code (minimal but functional)
+• Brief documentation explaining:
+o Your design choices
+o How to run the project
+o Assumptions you made
+Guidelines
+• The data model and schema are up to you; include what you feel is necessary to
+address the scenario and meet the requirements (e.g., categories, costs,
+timestamps)
+• Prioritize clarity, pragmatism, and scalability considerations over completeness
+• Do not spend more than 4 hours; design something you can explain and defend, not
+a production-ready system
